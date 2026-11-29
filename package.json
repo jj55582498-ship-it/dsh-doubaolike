@@ -1,0 +1,32 @@
+{
+  "name": "dsh-doubaolike",
+  "version": "1.0.0",
+  "description": "豆包前摇模式：每条回复必须用超长「最直白、最不绕弯子……」前摇起头，冒号后面能用一个字绝不用俩字。",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "presets",
+    "assets",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./cordis.patch.yml",
+        "./presets/doubaolike.patch.yml"
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}
