@@ -20,6 +20,7 @@
 ### 怎么装 & 怎么用？
 
 - **安装**：直接在 DSH 插件市场搜索 `dsh-doubaolike` 点击安装；
+- **npm 安装**：`npm install dsh-doubaolike`；
 - 或者把本页面的 GitHub 链接（`https://github.com/jj55582498-ship-it/dsh-doubaolike`）直接发给你的 DSH Agent，跟它说“帮我装一下这个插件”，它自己就会装好。
 - **用法**：新建会话时在模式列表里选 **豆包前摇模式**，随便问一个需要展开讲的问题，然后数它到底用了几个字回答你。
 
